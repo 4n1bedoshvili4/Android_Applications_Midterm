@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Midterm_Ani_Bedoshvili</string>
+    <string name="ani_bedoshvili">Ani Bedoshvili</string>
+    <string name="financital_portfel_manager">ფინანსური პორტფოლიოს მენეჯერი</string>
+    <string name="Change">რედაქტირება</string>
+    <string name="Incomes_and_expenses">შემოსავლები და ხარჯები</string>
+    <string name="monthly_income">თვიური შემოსავალი</string>
+    <string name="monthly_expenses">თვიური ხარჯები</string>
+    <string name="save">მონაცემების შენახვა</string>
+    <string name="example_income">მაგ: 2500</string>
+    <string name="example_expenses">მაგ:1200</string>
+    <string name="analysis">ანალიტიკა</string>
+    <string name="final_savings">დანაზოგი</string>
+    <string name="default_value">₾ 0.00</string>
+    <string name="K">შენიშვნა: გაანგარიშება ეფუძნება თქვენს ინდივიდუალურ K კოეფიციენტს (1.3).</string>
+</resources>
